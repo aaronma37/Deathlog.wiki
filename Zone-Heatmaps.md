@@ -5,4 +5,4 @@
 ## Eastern Kingdom
 
 ### Westfall
-[[https://github.com/aaronma37/Deathlog/git_images/Westfall.png|alt=octocat]]
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Westfall.png|alt=octocat]]
