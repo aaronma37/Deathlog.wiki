@@ -52,7 +52,7 @@
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Mulgore.png|alt=octocat]]
 
 ## Eastern Kingdom
-[[https://github.com/aaronma37/Deathlog/blob/master/git_images/EasternKingdom.png|alt=octocat]]
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/EasternKingdoms.png|alt=octocat]]
 
 ### Alterac Mountains
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Alterac.png|alt=octocat]]
@@ -73,10 +73,13 @@
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
 
 ### Badlands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Badlands.png|alt=octocat]]
 
 ### Duskwood
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Duskwood.png|alt=octocat]]
 
 ### Redridge Mountains
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Redridge.png|alt=octocat]]
 
 ### Westfall
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Arathi.png|alt=octocat]]
