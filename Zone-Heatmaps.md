@@ -58,7 +58,7 @@
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Alterac.png|alt=octocat]]
 
 ### Stranglethorn Vale
-[[https://github.com/aaronma37/Deathlog/blob/master/git_images/StranglethornVale.png|alt=octocat]]
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Stranglethorn.png|alt=octocat]]
 
 ### Hillsbrad Foothills
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Hillsbrad.png|alt=octocat]]
@@ -119,4 +119,3 @@
 
 ### Deadwind Pass
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/DeadwindPass.png|alt=octocat]]
-/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
