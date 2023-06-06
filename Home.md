@@ -4,11 +4,7 @@ To install, visit [https://www.curseforge.com/wow/addons/deathlog](https://www.c
 
 To contribute to the deathlog database or for inquiries, message me (Yazpad) (discord: `lakai.#2409`)
 
-## Statistics
-* Zone Heatmaps
-* Class Statistics
-* Creature Statistics
-* Instance Statistics
+To see statistics offline, use the table of contents to the right.
 
 ## Addon Widgets
 
