@@ -1,5 +1,7 @@
 # Overview
 
+Here you can view heatmaps for each of the zones in classic wow.  Note that there aren't a lot of recorded deaths in the higher level zones (contribute to the db if you can!); those will be updated as the database matures.  Also shown is the top 10 creatures by kill count.
+
 ## Kalimdor
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/kalimdor.png|alt=octocat]]
 
