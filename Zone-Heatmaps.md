@@ -1,9 +1,10 @@
 # Overview
 
-Here you can view heatmaps for each of the zones in classic wow.  Note that there aren't a lot of recorded deaths in the higher level zones (contribute to the db if you can!); those will be updated as the database matures.  Also shown is the top 10 creatures by kill count.
+Here you can view heatmaps for each of the zones in classic wow.  Note that there aren't a lot of recorded deaths in the higher level zones (contribute to the db if you can!); those will be updated as the database matures.  Also shown is the top 10 creatures by kill count and some basic death statistics for classes in that zone.
 
 ## Kalimdor
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/kalimdor.png|alt=octocat]]
+Currently, unlabeled deaths imply either drowning or falling. Not sure why, but most drowning/falling deaths record Kalimdor or Easternkingdoms as their map_id.
 
 ### Ashenvale
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Ashenvale.png|alt=octocat]]
@@ -43,6 +44,7 @@ Here you can view heatmaps for each of the zones in classic wow.  Note that ther
 
 ### Un'Goro Crater
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Ungoro.png|alt=octocat]]
+:t-rex: 
 
 ### Teldrassil
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Teldrassil.png|alt=octocat]]
@@ -61,6 +63,7 @@ Here you can view heatmaps for each of the zones in classic wow.  Note that ther
 
 ### Stranglethorn Vale
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Stranglethorn.png|alt=octocat]]
+Notice all of the booty bay guard kills from griefing
 
 ### Hillsbrad Foothills
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Hillsbrad.png|alt=octocat]]
@@ -70,6 +73,7 @@ Here you can view heatmaps for each of the zones in classic wow.  Note that ther
 
 ### Wetlands
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Wetlands.png|alt=octocat]]
+It is interesting to see how druids and hunters making a death run from Kalimdor affect this heatmap.  Also, low 10s making their way from Dun Morogh and failing to make it just south of Menethil Harbor.
 
 ### Arathi Highlands
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
@@ -82,6 +86,7 @@ Here you can view heatmaps for each of the zones in classic wow.  Note that ther
 
 ### Redridge Mountains
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Redridge.png|alt=octocat]]
+Redridge is interesting in that all of the recorded deaths are pretty well spread.  The coloration for each zone is normalized by the max number of kills within a particular place, but when they are so spread out, all locations are near the max.
 
 ### Westfall
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Arathi.png|alt=octocat]]
@@ -100,6 +105,7 @@ Here you can view heatmaps for each of the zones in classic wow.  Note that ther
 
 ### Elwynn Forest
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Elwynn.png|alt=octocat]]
+Interestingly, 1/8 of all recorded deaths occur in Elwynn Forest.
 
 ### Western Plaguelands
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/WesternPlaguelands.png|alt=octocat]]
