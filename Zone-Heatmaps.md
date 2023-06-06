@@ -1,7 +1,7 @@
 # Overview
 
 ## Kalimdor
-[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Kalimdor.png|alt=octocat]]
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/kalimdor.png|alt=octocat]]
 
 ### Ashenvale
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Ashenvale.png|alt=octocat]]
@@ -52,18 +52,25 @@
 [[https://github.com/aaronma37/Deathlog/blob/master/git_images/Mulgore.png|alt=octocat]]
 
 ## Eastern Kingdom
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/EasternKingdom.png|alt=octocat]]
 
 ### Alterac Mountains
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Alterac.png|alt=octocat]]
 
 ### Stranglethorn Vale
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/StranglethornVale.png|alt=octocat]]
 
 ### Hillsbrad Foothills
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Hillsbrad.png|alt=octocat]]
 
 ### The Hinterlands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
 
 ### Wetlands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Wetlands.png|alt=octocat]]
 
 ### Arathi Highlands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
 
 ### Badlands
 
@@ -72,30 +79,41 @@
 ### Redridge Mountains
 
 ### Westfall
-[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Westfall.png|alt=octocat]]
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Arathi.png|alt=octocat]]
 
 ### Loch Modan
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/LochModan.png|alt=octocat]]
 
 ### Swamp of Sorrows
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/SwampofSorrows.png|alt=octocat]]
 
 ### Silverpine Forest
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Silverpine.png|alt=octocat]]
 
 ### Searing Gorge
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/SearingGorge.png|alt=octocat]]
 
 ### Elwynn Forest
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Elwynn.png|alt=octocat]]
 
 ### Western Plaguelands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/WesternPlaguelands.png|alt=octocat]]
 
 ### Burning Steppes
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/BurningSteppes.png|alt=octocat]]
 
 ### Eastern Plaguelands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/EasternPlaguelands.png|alt=octocat]]
 
 ### Blasted Lands
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/BlastedLands.png|alt=octocat]]
 
 ### Dun Morogh
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/DunMorogh.png|alt=octocat]]
 
 ### Tirisfal Glades
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/Tirisfal.png|alt=octocat]]
 
 ### Deadwind Pass
-
-### Blackrock Mountain
+[[https://github.com/aaronma37/Deathlog/blob/master/git_images/DeadwindPass.png|alt=octocat]]
+/Deathlog/blob/master/git_images/TheHinterlands.png|alt=octocat]]
